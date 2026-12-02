@@ -1,0 +1,52 @@
+$ npm run build
+
+> projectflow@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 1321ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 18.4s
+  Running TypeScript ...
+  Finished TypeScript in 13.8s ...
+  Collecting page data using 3 workers ...
+✓ Collecting page data using 3 workers in 1117ms
+  Generating static pages using 3 workers (0/4) ...
+  Generating static pages using 3 workers (1/4) 
+  Generating static pages using 3 workers (2/4) 
+  Generating static pages using 3 workers (3/4) 
+✓ Generating static pages using 3 workers (4/4) in 451ms
+  Finalizing page optimization ...
+✓ Finalizing page optimization in 9ms
+
+Route (app)      Revalidate  Expire
+┌ ○ /                   30d      1y
+└ ○ /_not-found
+
+
+○  (Static)  prerendered as static content
+
+-----------------------------------------------------------------------------------
+
+$ npm run start
+
+> projectflow@0.1.0 start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+✓ Ready in 601ms
+✓ Running next.config.ts took 96ms
+
+-----------------------------------------------------------------------------------
+
+$ npm run lint
+npx tsc --noEmit
+
+> projectflow@0.1.0 lint
+> eslint
