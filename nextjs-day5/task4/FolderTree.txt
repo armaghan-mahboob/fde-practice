@@ -1,0 +1,14 @@
+app/
+  board/
+    page.tsx
+components/
+  TaskBoard.tsx
+lib/
+  board/
+    actions.ts
+    dal.ts
+    types.ts
+    validation.ts
+  session.ts
+__tests__/
+  board.test.ts

@@ -1,0 +1,19 @@
+app/
+  projects/
+    [projectId]/
+      page.tsx
+    new/
+      page.tsx
+    actions.ts
+    page.tsx
+components/
+  CreateProjectForm.tsx
+lib/
+  projects/
+    dal.ts
+    service.ts
+    types.ts
+    validation.ts
+  session.ts
+__tests__/
+  create-project.test.ts
